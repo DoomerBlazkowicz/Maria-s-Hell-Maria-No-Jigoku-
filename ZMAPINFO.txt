@@ -155,7 +155,7 @@ skill UltraNightmare
     -Painless monsters\
     -Instant Reaction from monsters\
     -Larger ammo pickups replaced with medium pickups\
-    -Armor and Health pickups grants 1 instead of 5\
+    -Armor and Health pickups grants 1 instead of 2\
     -Certain powerups are either disabled or became slightly rare\
     \
     For players looking for an extra challenge."
@@ -176,8 +176,6 @@ skill Hardcore
     Replaceactor = "ArmorBonus", "MariaArmorBonusSpawnerHarder"	
     Replaceactor = "MariaStimpack", "MariaStimpackspawnerHarder" 
     Replaceactor = "MariaMedikit", "MariaMedikitspawnerHarder" 
-    //Replaceactor = "MariaMediumHealthPotion", "MariaStimpackspawnerHarder" 
-    //Replaceactor = "MariaLargeHealthPotion", "MariaMedikitspawnerHarder" 
     Replaceactor = "GreenArmor", "MariaBallisticArmorspawnerHarder" 
     Replaceactor = "BlueArmor", "MariaHeavyArmorspawnerHarder"
     Replaceactor = "BlurSphere", "MariaSyringeCase" 
@@ -190,12 +188,12 @@ skill Hardcore
     Damage taken: 900%\
     Enemy health: 40%\
     -Medkits and Stimpacks are disabled except Stim Shots\
-    -Armour Plates instead of instant Armours\
+    -Armours are became rare but they have high protection percentage\
     -Bonus Items are disabled\
     -No Infight between monsters\
-    -Larger ammo pickups replaced with medium pickups\
-    -Armor and Health pickups grants 1 instead of 5\
-    -Certain powerups are either disabled or became slightly rare\
+    -Larger ammo pickups replaced with medium pickups or nothing\
+    -Certain powerups are either disabled or they spawn Stim Shot Box\
+    -Enemies deal very high damage, meaning sudden death\
     \
     For players looking for an extra challenge."
 }
