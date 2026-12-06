@@ -53,8 +53,9 @@ actor MariaBoomstick : MariaWeapon //Replaces SuperShotgun
 		SSGG A 1 Offset(0,34)
 		TNT1 A 0 A_PlaySound("Weapon/Shinigami/Dry",0)
 		SSGG A 1
+		SSGE A 1 A_PlaySound ("Weapon/NOB/Hamhit", CHAN_AUTO)
 		SSGE A 1
-	FireCounted:
+	FireCounted: 
 		NULL A 0 
 		{
 			If(CountInv("MariaBoomstickAmmo") < 2) { return state("DryFire"); }

@@ -206,16 +206,14 @@ MASPASL2 MASPASL2
 MASPASL3 MASPASL3
 
 //Nozomu Okaya's Bane
-$random Weapon/NOB/Fire {NOBFIRE1 NOBFIRE2 NOBFIRE3}  
-NOBFIRE1 NOBFIRE1
-NOBFIRE2 NOBFIRE2
-NOBFIRE3 NOBFIRE3
+Weapon/NOB/Fire         NOBFIRE
 Weapon/NOB/Switch       NOBSWIT
 Weapon/NOB/Open         NOBOPEN
 Weapon/NOB/Shake        NOBSHAK
 Weapon/NOB/Load         NOBLOAD
 Weapon/NOB/Close        NOBCLOS
 Weapon/NOB/Hammer       NOBHAMM
+Weapon/NOB/Hamhit       NOBHAM2
 Weapon/NOB/Dry          SSGDRY
 Weapon/NOB/Melee        NOBMELE
 Weapon/NOB/Bonk/Wall    MASSGMW
