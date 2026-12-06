@@ -3,12 +3,13 @@
 actor MariaSawSpawner : RandomSpawner Replaces Chainsaw
 {
     DropItem "MariaChainsaw", 255, 50
-    DropItem "MariaCrossbow", 255, 5
+    DropItem "MariaCrossbow", 255, 20
 }
 
 actor MariaPistolSpawner : RandomSpawner Replaces Pistol
 {
 	//DropItem "MariaPistol", 255, 100
+    DropItem "MariaCrossbow", 255, 75
 	DropItem "MariaRevolver", 255, 69
 	DropItem "MariaGrease", 255, 1
 }
@@ -45,6 +46,7 @@ actor MariaPistolSpawner : RandomSpawner Replaces Pistol
 actor MariaShotgunSpawner : RandomSpawner Replaces Shotgun
 {
 	DropItem "MariaShotgun", 255, 50
+    DropItem "MariaCrossbow", 255, 15
     DropItem "MariaBoomstick", 255, 5
 	DropItem "MariaRevolver", 255, 1
 }
