@@ -40,12 +40,30 @@ Actor MariaMedikitspawnerHarder : RandomSpawner //replaces Medikit
 Actor MariaBallisticArmorspawnerHarder : RandomSpawner //replaces GreenArmor
 {
     DropItem "MariaSurvivalItemBlank", 255, 10
-    DropItem "MariaBallisticArmor", 255, 5
+    DropItem "MariaBallisticArmorSurvival", 255, 5
 }
 
 Actor MariaHeavyArmorspawnerHarder : RandomSpawner //replaces BlueArmor
 {
     DropItem "MariaSurvivalItemBlank", 255, 15
-    DropItem "MariaHeavyArmor", 255, 5
-    DropItem "MariaSuperShield", 255, 1
+    DropItem "MariaHeavyArmorSurvival", 255, 5
+    DropItem "MariaSuperShieldSurvival", 255, 1
+}
+
+Actor MariaBallisticArmorSurvival : MariaBallisticArmor
+{
+	Armor.SavePercent 100
+	Armor.SaveAmount 100
+}
+
+Actor MariaHeavyArmorSurvival : MariaHeavyArmor
+{
+	Armor.Savepercent 150
+	Armor.Saveamount 150
+}
+
+Actor MariaSuperShieldSurvival : MariaSuperShield
+{
+  Armor.SavePercent 200
+  Armor.SaveAmount 200
 }
