@@ -40,7 +40,7 @@ Actor MariaOscillator : MariaWeapon
 		Goto ReadyLoop
 
 	ReadyLoop:
-		NLMG A 1 A_WeaponReady(WRF_ALLOWZOOM|WRF_ALLOWUSER1|WRF_ALLOWUSER2)
+		NLMG A 1 A_WeaponReady(WRF_ALLOWZOOM|WRF_ALLOWUSER1|WRF_ALLOWUSER2|WRF_ALLOWUSER3)
 		Loop
 
 	Fire:
