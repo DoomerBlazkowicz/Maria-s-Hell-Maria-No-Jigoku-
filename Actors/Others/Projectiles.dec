@@ -6,10 +6,10 @@ ACTOR MariaArrowMissile : FastProjectile //For Crossbow
 {
 	Radius 2
 	Height 4
-	Damage (40)
+	Damage (55)
     Gravity 0.2
-	DamageType "Bleeding"
-	PoisonDamage 14, 6, 45
+	//DamageType "Bleeding"
+	//PoisonDamage 14, 6, 45
 	Speed 150
 	PROJECTILE
     +DROPOFF
@@ -43,11 +43,10 @@ ACTOR MariaArrowMissile2 : MariaArrowMissile //For Oscillator
 	Radius 2
 	Height 4
 	Damage (35)
-	DamageType "Bleeding"
-	PoisonDamage 2, 2, 5
+	//DamageType "Bleeding"
+	//PoisonDamage 2, 2, 5
 	Speed 150
 }
-
 
 Actor MariaArrowTrail
 {
@@ -64,6 +63,72 @@ Actor MariaArrowTrail
     ARTR ABCDEF 1 Bright
     Stop
   }
+}
+
+ACTOR MariaArrowMissile3 : FastProjectile //For Ethereal Crossbow (Main)
+{
+	Radius 11
+	Height 8
+	Damage (60)
+	//DamageType "Bleeding"
+	//PoisonDamage 14, 6, 45
+	Speed 150
+	RenderStyle Add
+	PROJECTILE
+    +DROPOFF
+	-NOGRAVITY
+	+STRIFEDAMAGE
+	+BLOODSPLATTER
+	+NOEXTREMEDEATH
+	+ADDITIVEPOISONDAMAGE
+	+ADDITIVEPOISONDURATION
+	+PIERCEARMOR
+	States
+	{
+		Spawn:
+			EARB A 1 BRIGHT A_SpawnItem("MariaGreenFlareMedium")
+			Loop
+		Death:
+		Crash:
+            EARB BCD 4 BRIGHT A_SpawnItem("MariaGreenFlareMedium")
+			Stop
+		XDeath:
+            EARB BCD 4 BRIGHT A_SpawnItem("MariaGreenFlareMedium")
+			Stop
+	}
+}
+
+ACTOR MariaArrowMissile4 : FastProjectile //For Ethereal Crossbow (Decor)
+{
+	Radius 2
+	Height 4
+	Damage (30)
+	//DamageType "Bleeding"
+	//PoisonDamage 14, 6, 45
+	Speed 150
+	RenderStyle Add
+	PROJECTILE
+    +DROPOFF
+	-NOGRAVITY
+	+STRIFEDAMAGE
+	+BLOODSPLATTER
+	+NOEXTREMEDEATH
+	+ADDITIVEPOISONDAMAGE
+	+ADDITIVEPOISONDURATION
+	+PIERCEARMOR
+	States
+	{
+		Spawn:
+			EARO A 1 A_SpawnItem("MariaGreenFlareMedium")
+			Loop
+		Death:
+		Crash:
+            EARO BCD 4 BRIGHT A_SpawnItem("MariaGreenFlareMedium")
+			Stop
+		XDeath:
+            EARO BCD 4 BRIGHT A_SpawnItem("MariaGreenFlareMedium")
+			Stop
+	}
 }
 
 /////////////////////////////////
@@ -185,7 +250,7 @@ ACTOR MariaMicroRocket : ShinigamiGrenade //For Micro Rocket Launcher
         TNT1 A 0 A_JumpIf(CallACS("AntiTinnitus")==1, "NoRinging")
 		GLXP A 0 Bright A_NoGravity
 		TNT1 A 0 Bright radius_quake(7,16,0,960,0)
-		GLXP A 0 bright A_Explode(200,256,1,1)
+		GLXP A 0 bright A_Explode(200,170,1,1) 
 		GLXP A 0 A_SetTranslucent(0.75,1)
 		//RCKT A 2 Bright 
 		TNT1 A 0 A_PlaySound("Maria/Explosion/Ear",5,1,0,1)
@@ -196,7 +261,7 @@ ACTOR MariaMicroRocket : ShinigamiGrenade //For Micro Rocket Launcher
 	NoRinging:
 		GLXP A 0 Bright A_NoGravity
 		TNT1 A 0 Bright radius_quake(7,16,0,960,0)
-		GLXP A 0 bright A_Explode(200,256,1,1)
+		GLXP A 0 bright A_Explode(200,170,1,1)
 		GLXP A 0 A_SetTranslucent(0.75,1)
 		//RCKT A 2 Bright 
 		TNT1 A 0 A_SpawnItemEx("MariaShockWave")

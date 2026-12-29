@@ -22,7 +22,7 @@ ACTOR MariaCrossbow : MariaWeapon
 	States
 	{
 	Spawn:
-		CBOW A -1
+		CBWP A -1
 		Stop
 
 	Ready: 

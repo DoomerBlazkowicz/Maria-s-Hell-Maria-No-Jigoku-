@@ -14,7 +14,7 @@ setslot 4, "MariaAbakan", "MariaLMG", "MariaOscillator"
 setslot 5, "MariaThumper", "MariaMicroRocketLauncher"
 setslot 6, "MariaPlasmaRifle", "MariaAerosolCan", "MariaIncinerator"
 setslot 7, "MariaRocketLauncher", "MariaBFG", "MariaUnmakyr", "MariaGrimoire"
-setslot 8, "MariaCrossbow", "MariaSniperRifle"
+setslot 8, "MariaCrossbow", "MariaEtherealCrossbow", "MariaSniperRifle"
 
 AddKeySection "Maria Keys" "Maria_Keys"
 

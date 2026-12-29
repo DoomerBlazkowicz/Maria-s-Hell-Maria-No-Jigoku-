@@ -9,6 +9,7 @@ GameInfo
 	AddEventHandlers = "StepEventHandler"
     AddEventHandlers = "UseToPickup"
 	PickupColor = "Gray"
+	InfoPage = "MAPAGE1", "MAPAGE2", "MAPAGE3", "MAPAGE4", "MAPAGE5", "MAPAGE6", "MAPAGE7", "MAPAGE8", "MAPAGE9", "MAPAGE10", "MAPAGE11", "MAPAGE12", "MAPAGE13", "MAPAGE14", "MAPAGE15"
 	QuitMessages =  
 	"\c[Gray]You sure you wanna quit?",
 	"\c[Gray]Go ahead and leave. See if I care.",

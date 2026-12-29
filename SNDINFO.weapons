@@ -234,6 +234,11 @@ Weapon/Crossbow/Empty    MACBOWE
 Weapon/Crossbow/Arrow/Splatter MAVALM5
 Weapon/Crossbow/Arrow/Hit      NAILHIT
 
+//Ethereal Crossbow
+Weapon/EtherealCrossbow/Fire     MAEOWFR
+Weapon/EtherealCrossbow/Pull     MAEOWR1
+Weapon/EtherealCrossbow/Load     MAEOWR2
+
 //Abakan/Assault Rifle         
 $random Weapon/Shinigami/Fire {MARIFF1 MARIFF2 MARIFF3}
 MARIFF1 MARIFF1
@@ -419,6 +424,7 @@ Weapon/Chaingun/Loop     DTHMALP
 Weapon/Chaingun/Stop     DTHMASTP
 Weapon/Chaingun/Select   DTHMAUP
 Weapon/Chaingun/Deselect DTHMADWN
+Weapon/Chaingun/Belt     DTHMBELT
 
 /////////////////////////////
 /////////Tool sounds/////////

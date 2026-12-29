@@ -11,15 +11,16 @@ LISTMENU "MainMenu"
 	IfGame(Doom, Heretic, Hexen, Chex)
 	{
 		StaticPatch 94, 2, "M_MARIA"
-		Position 97, 72
+		Position 97, 67
 		IfOption(ReadThis)
 		{
-			Position 97, 64
+			Position 94, 69
 		}
 		TextItem "New Judgement", "n", "PlayerclassMenu", 0
 		TextItem "Load Judgement", "l", "LoadGameMenu", 0
 		TextItem "Save Judgement", "s", "SaveGameMenu",0
     	TextItem "Maria's Infirmary","m", "MHSettings",0
+        TextItem "Manual", b ,"ReadThisMenu"
 		TextItem "Options", "o", "OptionsMenu", 0
 		TextItem "Abandon", "q", "QuitMenu", 0
 		//AnimatedTransition 

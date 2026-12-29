@@ -26,7 +26,7 @@ ACTOR MariaSecretWeaponGiver : CustomInventory
 		TNT1 A 0 ACS_ExecuteAlways(700)
 		TNT1 A 0
         Stop
-   GiveWeapon2: //Sniper Rifle
+   GiveWeapon2: //
 		TNT1 A 1 A_jumpifinventory("MariaSniperRifle",1,"NoPickup")
 		TNT1 A 0 A_PlaySound ("Weapon/Sniper/Bolt/Foward")
 		TNT1 A 0 A_GiveInventory ("MariaSniperRifle",1)   
