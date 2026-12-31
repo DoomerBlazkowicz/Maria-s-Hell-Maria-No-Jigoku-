@@ -44,11 +44,7 @@ MAPLATE1 MAPLATE1
 MAPLATE2 MAPLATE2
 MAPLATE3 MAPLATE3
 
-$random Maria/Ammo/LightBullets/Single {MAPAMOM1 MAPAMOM2 MAPAMOM3}
-MAPAMOM1 MAPAMOM1
-MAPAMOM2 MAPAMOM2
-MAPAMOM3 MAPAMOM3
-
+Maria/Ammo/LightBullets/Single        MAPAMOUP
 Maria/Ammo/LightBullets/Box           MAPAMOBX
 Maria/Ammo/LightBullets/SpeedLoader   MAAMMOSL
 
