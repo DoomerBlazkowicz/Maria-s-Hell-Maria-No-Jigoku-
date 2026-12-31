@@ -1001,7 +1001,12 @@ Actor MariaRocketPlayer : Rocket
 	States
 	{
 	Spawn:
-		//TNT1 A 0 A_PlaySound("Rocket/Fly")	
+		TNT1 A 1
+		TNT1 A 0 A_CustomMissile("MariaRocketBackblast", 0, 0, angle-180, CMF_ABSOLUTEANGLE)
+		/*TNT1 A 0 BRIGHT A_CustomMissile("BackblastFlames1", 0, 0, angle-180, CMF_ABSOLUTEANGLE)
+		TNT1 A 0 BRIGHT A_CustomMissile("BackblastFlames2", 0, 0, angle-180, CMF_ABSOLUTEANGLE)
+		TNT1 A 0 BRIGHT A_CustomMissile("BackblastFlames3", 0, 0, angle-180, CMF_ABSOLUTEANGLE)
+		TNT1 A 0 BRIGHT A_CustomMissile("BackblastFlames4", 0, 0, angle-180, CMF_ABSOLUTEANGLE)*/
 	Live:
 		RCKT A 1 Bright
         {
@@ -1060,6 +1065,40 @@ ACTOR MariaRocketTrail : RocketSmokeTrail
 			Stop
 	}
 }
+
+Actor MariaRocketBackblast: FastProjectile
+{
+	speed 80
+	damage (random(12,12))
+	Decal "Scorch"
+	Radius 22
+	Height 12
+	Alpha 0.9
+	Scale 1.0
+	Renderstyle Add
+	+RIPPER
+	DamageType "Explosion"
+	States
+	{
+		Spawn:
+			TNT1 ABC 1
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(1,2),random(0,359),SXF_CLIENTSIDE)
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(1,3),random(0,359),SXF_CLIENTSIDE)
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(2,4),random(0,359),SXF_CLIENTSIDE)
+			Stop
+		Death:
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(1,2),random(0,359),SXF_CLIENTSIDE)
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(1,3),random(0,359),SXF_CLIENTSIDE)
+            TNT1 AA 0 A_SpawnItemEx ("MariaMediumExplosionFlames",0,0,0,2,0,random(2,4),random(0,359),SXF_CLIENTSIDE)
+			TNT1 A 0 A_CheckFloor("DeathFinish")
+			TNT1 A 3 A_Explode(180, 120, XF_HURTSOURCE, 0, 64)
+			Stop
+		DeathFinish:
+		    TNT1 A 1
+			Stop
+	}
+}
+
 
 /////////////////////////////////
 /////////////BFG Ball////////////

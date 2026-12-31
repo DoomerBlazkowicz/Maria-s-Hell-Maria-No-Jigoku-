@@ -188,3 +188,44 @@ ACTOR MariaRealFlameTrailsBlue: MariaTorchFlameTrails
         Stop
     }
 }
+
+ACTOR BackblastFlames1: MariaFlameTrails
+{
+    Scale 0.6
+	Speed 20
+	Alpha 1.0
+	-DOOMBOUNCE
+	-BOUNCEONWALLS
+	Renderstyle Add
+	States
+	{
+    Spawn:
+		tnt1 A 0
+		TNT1 A 3
+        EXPL ABCDEFGHI 1 BRIGHT
+        Stop
+	}
+}
+
+
+ACTOR BackblastFlames2: BackblastFlames1
+{
+    Scale 0.7
+	Speed 25
+}
+
+
+ACTOR BackblastFlames3: BackblastFlames1
+{
+    Scale 0.8
+	Speed 30
+}
+
+
+
+
+ACTOR BackblastFlames4: BackblastFlames1
+{
+    Scale 0.9
+	Speed 35
+}
